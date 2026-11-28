@@ -1,0 +1,148 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    color: #263238;
+}
+
+.container {
+    max-width: 960px;
+    margin: 30px auto;
+    background: #fff;
+    padding: 24px;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+header, footer {
+    padding: 16px;
+    background: #eaf2f8;
+    border-radius: 4px;
+}
+
+header h1 {
+    margin: 0 0 6px 0;
+}
+
+header p {
+    margin: 0;
+    color: #455a64;
+}
+
+nav {
+    display: flex;
+    gap: 16px;
+    padding: 14px 0;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+nav a {
+    color: #145a86;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    min-height: 260px;
+    padding: 16px 0;
+}
+
+footer {
+    text-align: center;
+    font-size: 14px;
+    margin-top: 16px;
+}
+
+/* Tabel CRUD */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+}
+
+table th, table td {
+    border: 1px solid #cfd8dc;
+    padding: 10px;
+    text-align: left;
+    font-size: 14px;
+}
+
+table th {
+    background-color: #145a86;
+    color: #ffffff;
+}
+
+table tr:nth-child(even) {
+    background-color: #f9fbfc;
+}
+
+/* Form Input */
+.form-modular {
+    max-width: 500px;
+}
+
+.form-group {
+    margin-bottom: 14px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+.form-group input[type="text"],
+.form-group input[type="number"],
+.form-group select {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #b0bec5;
+    border-radius: 4px;
+}
+
+/* Tombol */
+.btn {
+    display: inline-block;
+    padding: 7px 14px;
+    border: none;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 13px;
+    cursor: pointer;
+    color: #fff;
+}
+
+.btn-primary {
+    background-color: #145a86;
+}
+
+.btn-primary:hover {
+    background-color: #0e4263;
+}
+
+.btn-secondary {
+    background-color: #78909c;
+}
+
+.btn-edit {
+    background-color: #f39c12;
+}
+
+.btn-delete {
+    background-color: #c0392b;
+}
+
+.alert-error {
+    color: #c0392b;
+    background: #fdecea;
+    padding: 10px;
+    border-radius: 4px;
+}
