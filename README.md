@@ -120,9 +120,6 @@ Membuat komponen template `header.php` dan `footer.php` serta `style.css`, lalu 
   * [Tautan Screenshot Halaman Kontak (`latihan1/kontak.php`)](<img width="1366" height="768" alt="Screenshot (201)" src="https://github.com/user-attachments/assets/d1eb4c02-7eec-439d-9a52-bdf1bf1af04b" />
 )
 
-![Latihan 1 Home](screenshots/Screenshot%20(199).jpg)
-![Latihan 1 Profil](screenshots/Screenshot%20(200).jpg)
-![Latihan 1 Kontak](screenshots/Screenshot%20(201).jpg)
 
 ### Latihan 2: Library Function
 Membuat pustaka fungsi pada `helpers/functions.php` yang berisi `formatRupiah()`, `hitungDiskon()`, `validasiEmail()`, `ringkasTeks()`, dan `e()`, lalu menggunakannya pada dua halaman berbeda.
@@ -134,8 +131,7 @@ Membuat pustaka fungsi pada `helpers/functions.php` yang berisi `formatRupiah()`
 
 )
 
-![Latihan 2 Produk](screenshots/Screenshot%20(202).jpg)
-![Latihan 2 Artikel](screenshots/Screenshot%20(203).jpg)
+
 
 ### Latihan 3: Router Aman
 Membangun titik masuk tunggal `index.php` dengan daftar *whitelist* 5 rute (`dashboard`, `user/list`, `user/add`, `profil`, `kontak`) serta halaman penanganan `views/404.php` saat rute tidak terdaftar diakses.
@@ -155,12 +151,7 @@ Membangun titik masuk tunggal `index.php` dengan daftar *whitelist* 5 rute (`das
 
 )
 
-![Latihan 3 Dashboard](screenshots/Screenshot%20(204).jpg)
-![Latihan 3 List](screenshots/Screenshot%20(205).jpg)
-![Latihan 3 Add](screenshots/Screenshot%20(206).jpg)
-![Latihan 3 Profil](screenshots/Screenshot%20(207).jpg)
-![Latihan 3 Kontak](screenshots/Screenshot%20(208).jpg)
-![Latihan 3 404](screenshots/Screenshot%20(209).jpg)
+
 
 ### Latihan 4: Refactoring CRUD ke Struktur Modular
 Memisahkan proyek database CRUD praktikum sebelumnya ke dalam direktori `config/`, `views/`, `helpers/`, `modules/user/`, dan `assets/css/` yang dikendalikan sepenuhnya melalui router `index.php`.
@@ -173,9 +164,6 @@ Memisahkan proyek database CRUD praktikum sebelumnya ke dalam direktori `config/
   * [Tautan Screenshot Halaman Tambah Barang (`latihan4/index.php?page=user/add`)](<img width="1366" height="768" alt="Screenshot (213)" src="https://github.com/user-attachments/assets/2084e916-7b7e-4268-9652-479261c82860" />
 )
 
-![Latihan 4 Dashboard](screenshots/Screenshot%20(211).jpg)
-![Latihan 4 List](screenshots/Screenshot%20(212).jpg)
-![Latihan 4 Add](screenshots/Screenshot%20(213).jpg)
 
 ---
 
