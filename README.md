@@ -115,55 +115,51 @@ Membuat komponen template `header.php` dan `footer.php` serta `style.css`, lalu 
 * **Lampiran Dokumentasi Latihan 1:**
   * [Tautan Screenshot Halaman Home] <img width="1366" height="768" alt="Screenshot (199)" src="https://github.com/user-attachments/assets/4d9d7dff-b759-43e4-86cc-2b460d2deaaf" />
 
-  * [Tautan Screenshot Halaman Profil (`latihan1/profil.php`)](screenshots/Screenshot%20(200).jpg)
-  * [Tautan Screenshot Halaman Kontak (`latihan1/kontak.php`)](screenshots/Screenshot%20(201).jpg)
+  * [Tautan Screenshot Halaman Profil] <img width="1366" height="768" alt="Screenshot (200)" src="https://github.com/user-attachments/assets/be7847d9-a025-43bb-8584-b9866edaeaa1" />
 
-![Latihan 1 Home](<img width="1366" height="768" alt="Screenshot (199)" src="https://github.com/user-attachments/assets/bd948b95-f84a-42a1-a189-d43a0b992d53" />
-)
-![Latihan 1 Profil](screenshots/Screenshot%20(200).jpg)
-![Latihan 1 Kontak](screenshots/Screenshot%20(201).jpg)
+  * [Tautan Screenshot Halaman Kontak] <img width="1366" height="768" alt="Screenshot (201)" src="https://github.com/user-attachments/assets/848ff0a6-5916-433c-a144-d8daaeb27bf4" />
+
 
 ### Latihan 2: Library Function
 Membuat pustaka fungsi pada `helpers/functions.php` yang berisi `formatRupiah()`, `hitungDiskon()`, `validasiEmail()`, `ringkasTeks()`, dan `e()`, lalu menggunakannya pada dua halaman berbeda.
 
 * **Lampiran Dokumentasi Latihan 2:**
-  * [Tautan Screenshot Halaman Produk (`latihan2/halaman_produk.php`)](screenshots/Screenshot%20(202).jpg)
-  * [Tautan Screenshot Halaman Artikel (`latihan2/halaman_artikel.php`)](screenshots/Screenshot%20(203).jpg)
+  * [Tautan Screenshot Halaman Produk] <img width="1366" height="768" alt="Screenshot (202)" src="https://github.com/user-attachments/assets/6ee092cc-f56c-490b-9700-0ae12edf5e7b" />
 
-![Latihan 2 Produk](screenshots/Screenshot%20(202).jpg)
-![Latihan 2 Artikel](screenshots/Screenshot%20(203).jpg)
+  * [Tautan Screenshot Halaman Artikel] <img width="1366" height="768" alt="Screenshot (203)" src="https://github.com/user-attachments/assets/9b95baf0-b8ee-4f50-b2d1-58df9ecd248f" />
+
+
 
 ### Latihan 3: Router Aman
 Membangun titik masuk tunggal `index.php` dengan daftar *whitelist* 5 rute (`dashboard`, `user/list`, `user/add`, `profil`, `kontak`) serta halaman penanganan `views/404.php` saat rute tidak terdaftar diakses.
 
 * **Lampiran Dokumentasi Latihan 3:**
-  * [Tautan Screenshot Rute Dashboard (`index.php`)](screenshots/Screenshot%20(204).jpg)
-  * [Tautan Screenshot Rute Data User (`index.php?page=user/list`)](screenshots/Screenshot%20(205).jpg)
-  * [Tautan Screenshot Rute Tambah User (`index.php?page=user/add`)](screenshots/Screenshot%20(206).jpg)
-  * [Tautan Screenshot Rute Profil (`index.php?page=profil`)](screenshots/Screenshot%20(207).jpg)
-  * [Tautan Screenshot Rute Kontak (`index.php?page=kontak`)](screenshots/Screenshot%20(208).jpg)
-  * [Tautan Screenshot Pengujian Rute Tidak Terdaftar - 404 (`index.php?page=admin/rahasia`)](screenshots/Screenshot%20(209).jpg)
+  * [Tautan Screenshot Rute Dashboard] <img width="1366" height="768" alt="Screenshot (204)" src="https://github.com/user-attachments/assets/0d09fde7-3be9-4782-971b-111748ad5f3e" />
 
-![Latihan 3 Dashboard](screenshots/Screenshot%20(204).jpg)
-![Latihan 3 List](screenshots/Screenshot%20(205).jpg)
-![Latihan 3 Add](screenshots/Screenshot%20(206).jpg)
-![Latihan 3 Profil](screenshots/Screenshot%20(207).jpg)
-![Latihan 3 Kontak](screenshots/Screenshot%20(208).jpg)
-![Latihan 3 404](screenshots/Screenshot%20(209).jpg)
+  * [Tautan Screenshot Rute Data User] <img width="1366" height="768" alt="Screenshot (205)" src="https://github.com/user-attachments/assets/57de1c73-7551-46ff-adca-418a9874d710" />
+
+  * [Tautan Screenshot Rute Tambah User] <img width="1366" height="768" alt="Screenshot (206)" src="https://github.com/user-attachments/assets/019dbd2e-7115-47ce-b271-35a8751ce285" />
+
+  * [Tautan Screenshot Rute Profil] <img width="1366" height="768" alt="Screenshot (207)" src="https://github.com/user-attachments/assets/58795681-7f2b-4c04-bcd2-8ec209951914" />
+
+  * [Tautan Screenshot Rute Kontak] <img width="1366" height="768" alt="Screenshot (208)" src="https://github.com/user-attachments/assets/004f338b-3999-4751-b80d-ed6c2c21a058" />
+
+  * [Tautan Screenshot Pengujian Rute Tidak Terdaftar - 404] <img width="1366" height="768" alt="Screenshot (209)" src="https://github.com/user-attachments/assets/b7dbf82a-2493-4ccc-b93f-46ebd441d0a7" />
+
+
 
 ### Latihan 4: Refactoring CRUD ke Struktur Modular
 Memisahkan proyek database CRUD praktikum sebelumnya ke dalam direktori `config/`, `views/`, `helpers/`, `modules/user/`, dan `assets/css/` yang dikendalikan sepenuhnya melalui router `index.php`.
 
 * **Lampiran Dokumentasi Latihan 4:**
-  * [Tautan Screenshot Halaman Dashboard (`latihan4/index.php`)](screenshots/Screenshot%20(211).jpg)
-  * [Tautan Screenshot Halaman Daftar Barang (`latihan4/index.php?page=user/list`)](screenshots/Screenshot%20(212).jpg)
-  * [Tautan Screenshot Halaman Tambah Barang (`latihan4/index.php?page=user/add`)](screenshots/Screenshot%20(213).jpg)
+  * [Tautan Screenshot Halaman Dashboard] <img width="1366" height="768" alt="Screenshot (211)" src="https://github.com/user-attachments/assets/0ed84a3d-53e3-43f5-95c4-2e9976c50a55" />
 
-![Latihan 4 Dashboard](screenshots/Screenshot%20(211).jpg)
-![Latihan 4 List](screenshots/Screenshot%20(212).jpg)
-![Latihan 4 Add](screenshots/Screenshot%20(213).jpg)
+  * [Tautan Screenshot Halaman Daftar Barang] <img width="1366" height="768" alt="Screenshot (212)" src="https://github.com/user-attachments/assets/7a1cf5e8-0724-441d-ae7e-f086702bcd06" />
+
+  * [Tautan Screenshot Halaman Tambah Barang] <img width="1366" height="768" alt="Screenshot (213)" src="https://github.com/user-attachments/assets/8ee59796-ed8b-4219-a730-d60c2ad9141d" />
 
 ---
+
 
 ## 7. Kendala yang Ditemukan dan Cara Mengatasinya
 
