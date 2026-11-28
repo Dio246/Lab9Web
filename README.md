@@ -113,23 +113,17 @@ Aplikasi pada **Latihan 3** dan **Latihan 4** menggunakan parameter URL `index.p
 Membuat komponen template `header.php` dan `footer.php` serta `style.css`, lalu memanggilnya menggunakan `require_once __DIR__ . '/header.php';` dan `require_once __DIR__ . '/footer.php';` pada halaman `home.php`, `profil.php`, dan `kontak.php`.
 
 * **Lampiran Dokumentasi Latihan 1:**
-  * [Tautan Screenshot Halaman Home (`latihan1/home.php`)](<img width="1366" height="768" alt="Screenshot (199)" src="https://github.com/user-attachments/assets/0e11e1e2-0c00-4a8d-afc8-a5b4d23bc275" />
-)
-  * [Tautan Screenshot Halaman Profil (`latihan1/profil.php`)](<img width="1366" height="768" alt="Screenshot (200)" src="https://github.com/user-attachments/assets/628ca294-0c8b-4fc6-9205-437374b44763" />
-)
-  * [Tautan Screenshot Halaman Kontak (`latihan1/kontak.php`)](<img width="1366" height="768" alt="Screenshot (201)" src="https://github.com/user-attachments/assets/d1eb4c02-7eec-439d-9a52-bdf1bf1af04b" />
-)
+  * [Tautan Screenshot Halaman Home (`latihan1/home.php`)](<img width="1366" height="768" alt="Screenshot (199)" src="https://github.com/user-attachments/assets/0e11e1e2-0c00-4a8d-afc8-a5b4d23bc275" />)
+  * [Tautan Screenshot Halaman Profil (`latihan1/profil.php`)](<img width="1366" height="768" alt="Screenshot (200)" src="https://github.com/user-attachments/assets/628ca294-0c8b-4fc6-9205-437374b44763" />)
+  * [Tautan Screenshot Halaman Kontak (`latihan1/kontak.php`)](<img width="1366" height="768" alt="Screenshot (201)" src="https://github.com/user-attachments/assets/d1eb4c02-7eec-439d-9a52-bdf1bf1af04b" />)
 
 
 ### Latihan 2: Library Function
 Membuat pustaka fungsi pada `helpers/functions.php` yang berisi `formatRupiah()`, `hitungDiskon()`, `validasiEmail()`, `ringkasTeks()`, dan `e()`, lalu menggunakannya pada dua halaman berbeda.
 
 * **Lampiran Dokumentasi Latihan 2:**
-  * [Tautan Screenshot Halaman Produk (`latihan2/halaman_produk.php`)](<img width="1366" height="768" alt="Screenshot (202)" src="https://github.com/user-attachments/assets/f2386aeb-890b-4409-a918-30c87051074c" />
-)
-  * [Tautan Screenshot Halaman Artikel (`latihan2/halaman_artikel.php`)](<img width="1366" height="768" alt="Screenshot (204)" src="https://github.com/user-attachments/assets/5b2b4e91-6b90-47d4-8d29-87e720c167e2" />
-
-)
+  * [Tautan Screenshot Halaman Produk (`latihan2/halaman_produk.php`)](<img width="1366" height="768" alt="Screenshot (202)" src="https://github.com/user-attachments/assets/f2386aeb-890b-4409-a918-30c87051074c" />)
+  * [Tautan Screenshot Halaman Artikel (`latihan2/halaman_artikel.php`)](<img width="1366" height="768" alt="Screenshot (204)" src="https://github.com/user-attachments/assets/5b2b4e91-6b90-47d4-8d29-87e720c167e2" />)
 
 
 
@@ -137,19 +131,12 @@ Membuat pustaka fungsi pada `helpers/functions.php` yang berisi `formatRupiah()`
 Membangun titik masuk tunggal `index.php` dengan daftar *whitelist* 5 rute (`dashboard`, `user/list`, `user/add`, `profil`, `kontak`) serta halaman penanganan `views/404.php` saat rute tidak terdaftar diakses.
 
 * **Lampiran Dokumentasi Latihan 3:**
-  * [Tautan Screenshot Rute Dashboard (`index.php`)](<img width="1366" height="768" alt="Screenshot (203)" src="https://github.com/user-attachments/assets/879726b3-63dc-4261-81f9-f570e6c3d534" />
-)
-  * [Tautan Screenshot Rute Data User (`index.php?page=user/list`)](<img width="1366" height="768" alt="Screenshot (205)" src="https://github.com/user-attachments/assets/515a313f-d024-4350-b486-1de7cd00b412" />
-)
-  * [Tautan Screenshot Rute Tambah User (`index.php?page=user/add`)](<img width="1366" height="768" alt="Screenshot (206)" src="https://github.com/user-attachments/assets/94e21c75-01e3-4c59-91df-6b85757f31d5" />
-)
-  * [Tautan Screenshot Rute Profil (`index.php?page=profil`)](<img width="1366" height="768" alt="Screenshot (207)" src="https://github.com/user-attachments/assets/ffce2051-ffb1-42d6-adfc-e11ab87d05db" />
-)
-  * [Tautan Screenshot Rute Kontak (`index.php?page=kontak`)](<img width="1366" height="768" alt="Screenshot (208)" src="https://github.com/user-attachments/assets/59937240-bcff-4734-bfb7-42321a55e94b" />
-)
-  * [Tautan Screenshot Pengujian Rute Tidak Terdaftar - 404 (`index.php?page=admin/rahasia`)](<img width="1366" height="768" alt="Screenshot (209)" src="https://github.com/user-attachments/assets/9954492a-37ff-4fcd-9ec8-9231812184de" />
-
-)
+  * [Tautan Screenshot Rute Dashboard (`index.php`)](<img width="1366" height="768" alt="Screenshot (203)" src="https://github.com/user-attachments/assets/879726b3-63dc-4261-81f9-f570e6c3d534" />)
+  * [Tautan Screenshot Rute Data User (`index.php?page=user/list`)](<img width="1366" height="768" alt="Screenshot (205)" src="https://github.com/user-attachments/assets/515a313f-d024-4350-b486-1de7cd00b412" />)
+  * [Tautan Screenshot Rute Tambah User (`index.php?page=user/add`)](<img width="1366" height="768" alt="Screenshot (206)" src="https://github.com/user-attachments/assets/94e21c75-01e3-4c59-91df-6b85757f31d5" />)
+  * [Tautan Screenshot Rute Profil (`index.php?page=profil`)](<img width="1366" height="768" alt="Screenshot (207)" src="https://github.com/user-attachments/assets/ffce2051-ffb1-42d6-adfc-e11ab87d05db" />)
+  * [Tautan Screenshot Rute Kontak (`index.php?page=kontak`)](<img width="1366" height="768" alt="Screenshot (208)" src="https://github.com/user-attachments/assets/59937240-bcff-4734-bfb7-42321a55e94b" />)
+  * [Tautan Screenshot Pengujian Rute Tidak Terdaftar - 404 (`index.php?page=admin/rahasia`)](<img width="1366" height="768" alt="Screenshot (209)" src="https://github.com/user-attachments/assets/9954492a-37ff-4fcd-9ec8-9231812184de" />)
 
 
 
