@@ -113,8 +113,8 @@ Aplikasi pada **Latihan 3** dan **Latihan 4** menggunakan parameter URL `index.p
 Membuat komponen template `header.php` dan `footer.php` serta `style.css`, lalu memanggilnya menggunakan `require_once __DIR__ . '/header.php';` dan `require_once __DIR__ . '/footer.php';` pada halaman `home.php`, `profil.php`, dan `kontak.php`.
 
 * **Lampiran Dokumentasi Latihan 1:**
-  * [Tautan Screenshot Halaman Home (`<img width="1366" height="768" alt="Screenshot (199)" src="https://github.com/user-attachments/assets/c8249f71-6dac-4118-bb67-78dfbf0e9166" />
-`)]
+  * [Tautan Screenshot Halaman Home] <img width="1366" height="768" alt="Screenshot (199)" src="https://github.com/user-attachments/assets/4d9d7dff-b759-43e4-86cc-2b460d2deaaf" />
+
   * [Tautan Screenshot Halaman Profil (`latihan1/profil.php`)](screenshots/Screenshot%20(200).jpg)
   * [Tautan Screenshot Halaman Kontak (`latihan1/kontak.php`)](screenshots/Screenshot%20(201).jpg)
 
