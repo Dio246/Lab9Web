@@ -156,7 +156,7 @@ Memisahkan proyek database CRUD praktikum sebelumnya ke dalam direktori `config/
 
   * [Tautan Screenshot Halaman Daftar Barang] <img width="1366" height="768" alt="Screenshot (212)" src="https://github.com/user-attachments/assets/7a1cf5e8-0724-441d-ae7e-f086702bcd06" />
 
-  * [Tautan Screenshot Halaman Tambah Barang] <img width="1366" height="768" alt="Screenshot (213)" src="https://github.com/user-attachments/assets/8ee59796-ed8b-4219-a730-d60c2ad9141d" />
+  * [Tautan Screenshot Halaman Tambah Barang] <img width="1366" height="768" alt="Screenshot (213)" src="https://github.com/user-attachments/assets/f6a3dcaa-68d3-44bc-93ce-fcfde9600f5c" />
 
 ---
 
